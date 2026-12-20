@@ -1,1 +1,25 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --text-dark: #18181b;
+  --text-muted: #71717a;
+  --accent: #d92d20;       /* Appetizing spice red */
+  --accent-dark: #b42318;
+  --gold: #eab308;         /* Diamond emblem gold */
+  --veg: #15803d;
+  --non-veg: #b91c1c;
+  --border: #e4e4e7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+}
