@@ -1,3 +1,7 @@
+## Live Demo
+
+- **Customer Ordering App:** https://diamond-fast-food.vercel.app/
+- **Repository:** https://github.com/pothuteja/diamond-fast-food
 # Diamond Fast Food
 
 Mobile-first online food ordering web app for **Diamond Fast Food** (Main Road, Near Korutla Bus Stand), built on a zero-cost architecture: an **Angular** frontend hosted on **Vercel** paired with a **Google Apps Script** headless JSON API for live store status, contact configuration, and menu management.
